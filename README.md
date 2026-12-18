@@ -14,3 +14,7 @@ Lantern is a fictional static site generator written in Go with HTML/CSS templat
 ```sh
 go run ./cmd/lantern --in ./content --out ./public
 ```
+
+## License
+
+Dual-licensed under MIT OR Apache-2.0. See `LICENSE`.
