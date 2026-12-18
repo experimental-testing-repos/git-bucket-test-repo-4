@@ -1,4 +1,4 @@
-// Package render provides HTML and Markdown rendering for Lantern.
+// Package render provides markup and Markdown rendering utilities for Lantern SSG.
 package render
 
 import "strings"
